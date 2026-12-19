@@ -132,3 +132,8 @@ footer p{margin:0 0 6px}
 }
 
 @media(max-width:600px){.brand img{height:34px}}
+
+/* artykuły */
+.art{max-width:760px}
+.art h2{margin:1.6em 0 .5em}
+.art p{line-height:1.7}
