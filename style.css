@@ -137,3 +137,9 @@ footer p{margin:0 0 6px}
 .art{max-width:760px}
 .art h2{margin:1.6em 0 .5em}
 .art p{line-height:1.7}
+
+/* pasek świąteczny (ukrywa się sam po 6.01.2027) */
+.xmas{background:var(--gold);color:var(--navy);font-size:15px;line-height:1.4;padding:10px 0;text-align:center}
+.xmas b{font-weight:700}
+.xmas-star{display:inline-block;margin-right:4px}
+@media (max-width:600px){.xmas-sig{display:block}}
